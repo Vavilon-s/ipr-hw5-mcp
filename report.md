@@ -167,6 +167,8 @@ content-length: 175
 
 ### Мои команды сборки и запуска:
 ```bash
+Konstantin@MacBook-Air-Kostin starter % docker build -t mcp_hw .
+[+] Building 15.0s (10/10) FINISHED                                                                              docker:desktop-linux
 Konstantin@MacBook-Air-Kostin starter % docker run -d --name mcp_server -p 127.0.0.1:8000:8000 mcp_hw 
 e251de915c4b4531534d71d06d6c8a9557c55ec6775c255eabde70520b8de26a
 Konstantin@MacBook-Air-Kostin starter % docker logs mcp_server
